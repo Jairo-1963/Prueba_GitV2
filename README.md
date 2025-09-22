@@ -1,2 +1,2 @@
 # Prueba_GitV2
-Prueba de instalacion
+Esto es una prueba de github
